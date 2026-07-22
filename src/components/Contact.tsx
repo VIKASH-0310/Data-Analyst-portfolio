@@ -34,8 +34,8 @@ export default function Contact() {
     {
       icon: <LinkedinIcon className="w-5 h-5" />,
       label: "LinkedIn",
-      value: "linkedin.com/in/vikashmohan",
-      href: "https://linkedin.com/in/vikashmohan",
+      value: "linkedin.com/in/vikash-m-aabb73275",
+      href: "https://www.linkedin.com/in/vikash-m-aabb73275",
     },
     {
       icon: <GithubIcon className="w-5 h-5" />,

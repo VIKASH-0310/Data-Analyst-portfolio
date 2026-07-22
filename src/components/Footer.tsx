@@ -47,7 +47,7 @@ export default function Footer() {
         {/* Social Icons */}
         <div className="flex items-center gap-4">
           <a
-            href="https://linkedin.com/in/vikashmohan"
+            href="https://www.linkedin.com/in/vikash-m-aabb73275"
             target="_blank"
             rel="noopener noreferrer"
             className="p-2 rounded-full bg-white/[0.03] border border-white/[0.08] text-text-muted hover:text-white hover:border-accent-orange hover:text-accent-orange transition-all duration-300"

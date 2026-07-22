@@ -12,10 +12,11 @@ export default function SmoothScroll({ children }: SmoothScrollProps) {
     <ReactLenis
       root
       options={{
-        duration: 1.2,
-        lerp: 0.08,
-        syncTouch: true,
+        duration: 1.0,
+        lerp: 0.1,
+        syncTouch: false,
         smoothWheel: true,
+        touchMultiplier: 1.5,
       }}
     >
       {children}
